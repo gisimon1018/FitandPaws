@@ -89,9 +89,11 @@ export default function AdoptionPage() {
       
       {/* 1. Navbar */}
       <nav className="w-full z-50 p-6 md:px-12 flex justify-between items-center bg-white shadow-sm sticky top-0">
+      <a href="/">
         <h1 className="text-2xl md:text-3xl font-extrabold tracking-wider text-green-800 cursor-pointer">
           FitandPaws
         </h1>
+        </a>
         <ul className="hidden md:flex space-x-8 text-sm md:text-base font-medium text-gray-600">
         <a href="/">
           <li className="cursor-pointer hover:text-green-700 transition-colors">홈</li>

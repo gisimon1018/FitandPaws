@@ -65,9 +65,11 @@ export default function FitnessPage() {
       
       {/* 1. Navbar (내부 페이지용 네비게이션바 - 배경색 추가) */}
       <nav className="w-full z-50 p-6 md:px-12 flex justify-between items-center bg-black text-white sticky top-0">
+        <a href="/">
         <h1 className="text-2xl md:text-3xl font-extrabold tracking-wider cursor-pointer">
           FitandPaws
         </h1>
+        </a>
         <ul className="hidden md:flex space-x-8 text-sm md:text-base font-medium">
         <a href="/">
           <li className="cursor-pointer hover:text-yellow-300 transition-colors">홈</li>
